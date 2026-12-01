@@ -1,0 +1,38 @@
+{
+    "name": "laluciole/statamic-shortlinks",
+    "description": "Generate short links & QR codes for Statamic entries.",
+    "homepage": "https://www.laluciole.dev/",
+    "type": "statamic-addon",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "La Luciole SAS",
+            "email": "support@laluciole.dev",
+            "homepage": "https://www.laluciole.dev/"
+        }
+    ],
+    "support": {
+        "email": "support@laluciole.dev"
+    },
+    "require": {
+        "php": "^8.2",
+        "statamic/cms": "^6.0",
+        "bacon/bacon-qr-code": "^3.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Acme\\ShortLinks\\": "src"
+        }
+    },
+    "extra": {
+        "statamic": {
+            "name": "Short Links",
+            "description": "Generate short links & QR codes for Statamic entries."
+        },
+        "laravel": {
+            "providers": [
+                "Laluciole\\ShortLinks\\ServiceProvider"
+            ]
+        }
+    }
+}
