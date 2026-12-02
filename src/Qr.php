@@ -1,6 +1,6 @@
 <?php
 
-namespace Acme\ShortLinks;
+namespace Laluciole\ShortLinks;
 
 use BaconQrCode\Renderer\Image\SvgImageBackEnd;
 use BaconQrCode\Renderer\ImageRenderer;

@@ -21,13 +21,13 @@
     },
     "autoload": {
         "psr-4": {
-            "Acme\\ShortLinks\\": "src"
+            "Laluciole\\ShortLinks\\": "src"
         }
     },
     "extra": {
         "statamic": {
             "name": "Short Links",
-            "description": "Generate short links & QR codes for Statamic entries."
+            "description": "Generate short links and QR codes for Statamic entries."
         },
         "laravel": {
             "providers": [

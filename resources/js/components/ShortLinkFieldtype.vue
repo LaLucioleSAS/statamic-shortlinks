@@ -77,12 +77,12 @@
                 <Button type="button" :text="copied ? labels.copied : labels.copy" @click="copy" />
             </div>
 
-            <div class="flex align-center gap-4">
-                <div class="short-link-qr rounded bg-white p-1" v-html="meta.qr" />
-            </div>
-            <div class="flex gap-2">
-                <Button type="button" :text="labels.download_svg" @click="downloadSvg" />
-                <Button type="button" :text="labels.download_png" @click="downloadPng" />
+            <div class="flex items-start gap-4">
+                <div class="short-link-qr rounded border bg-white p-1" v-html="meta.qr" />
+                <div class="flex flex-col gap-2">
+                    <Button type="button" :text="labels.download_svg" @click="downloadSvg" />
+                    <Button type="button" :text="labels.download_png" @click="downloadPng" />
+                </div>
             </div>
         </div>
     </div>
@@ -94,7 +94,7 @@
         height: 168px;
     }
 
-    .short-link-qr svg {
+    .short-link-qr :deep(svg) {
         display: block;
         width: 100%;
         height: 100%;
