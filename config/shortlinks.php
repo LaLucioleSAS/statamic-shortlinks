@@ -7,4 +7,6 @@ return [
     'alphabet' => 'abcdefghijkmnpqrstuvwxyz23456789',
     'collections' => [],
     'file' => 'content/short-links.yaml',
+    'logo' => env('SHORTLINK_LOGO', ''),
+    'logo_size' => 0.22,
 ];
