@@ -18,6 +18,10 @@ class RedirectController {
 
         abort_if(! $url, 404);
 
+        if (parse_url($url, PHP_URL_HOST) === config('shortlinks.domain')) {
+            $url = rtrim(config('app.url'), '/').$entry->url();
+        }
+
         return redirect()->away($url, 302)->header('X-Robots-Tag', 'noindex');
     }
 
